@@ -1,0 +1,12 @@
+<resources>
+    <string name="api_key">qgFfU8looXOL5jvdBTqjepnq4Wk9BZgb</string>
+    <string name="base_currency">RUB</string>
+
+    <string name="app_name">4People</string>
+    <string name="popular">Популярное</string>
+    <string name="saved">Избранное</string>
+
+    <string name="wait">Пожалуйста подождите…</string>
+    <string name="currencies_not_found">Валют не найдено</string>
+    <string name="server_error">Ошибка на сервере,\n попробуйте перезагрузить страницу</string>
+</resources>

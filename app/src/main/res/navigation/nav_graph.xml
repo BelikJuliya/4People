@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/popularCurrenciesFragment">
+
+    <fragment
+        android:id="@+id/popularCurrenciesFragment"
+        android:name="android.example.app.ui.currency.CurrencyFragment"
+        android:label="PopularCurrenciesFragment">
+        <action
+            android:id="@+id/action_popularCurrenciesFragment_to_savedCurrenciesFragment"
+            app:destination="@id/savedCurrenciesFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/savedCurrenciesFragment"
+        android:name="android.example.app.ui.saved.SavedCurrenciesFragment"
+        android:label="SavedCurrenciesFragment" />
+</navigation>
